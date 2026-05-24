@@ -16,7 +16,7 @@ export default function HomePage() {
   };
 
   return (
-    <main className="min-h-screen bg-stone-51 text-stone-900 font-serif">
+    <main className="min-h-screen bg-stone-50 text-stone-900 font-serif">
       <article className="max-w-[640px] mx-auto px-6 py-16 space-y-12">
         {/* Hero */}
         <header className="space-y-6">
